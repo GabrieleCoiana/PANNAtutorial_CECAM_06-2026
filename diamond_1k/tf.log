@@ -1,0 +1,148 @@
+Converted call: <function _from_generator.<locals>.flat_map_fn at 0x7fe69c2bfd80>
+    args: (<tf.Tensor 'args_0:0' shape=() dtype=int32>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.flat_map_fn at 0x7fe69c2bfd80>: DoNotConvert rule for tensorflow
+Converted call: <function _from_generator.<locals>.get_iterator_id_fn at 0x7fe69c2bfa60>
+    args: (<tf.Tensor 'args_0:0' shape=() dtype=int32>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.get_iterator_id_fn at 0x7fe69c2bfa60>: DoNotConvert rule for tensorflow
+Converted call: <function _from_generator.<locals>.generator_next_fn at 0x7fe69c2bf920>
+    args: (<tf.Tensor 'args_0:0' shape=<unknown> dtype=int64>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.generator_next_fn at 0x7fe69c2bf920>: DoNotConvert rule for tensorflow
+Converted call: <function _from_generator.<locals>.finalize_fn at 0x7fe69c2bfce0>
+    args: (<tf.Tensor 'args_0:0' shape=<unknown> dtype=int64>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.finalize_fn at 0x7fe69c2bfce0>: DoNotConvert rule for tensorflow
+Converted call: <function _from_generator.<locals>.flat_map_fn at 0x7fe69c104900>
+    args: (<tf.Tensor 'args_0:0' shape=() dtype=int32>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.flat_map_fn at 0x7fe69c104900>: DoNotConvert rule for tensorflow
+Converted call: <function _from_generator.<locals>.get_iterator_id_fn at 0x7fe7f79771a0>
+    args: (<tf.Tensor 'args_0:0' shape=() dtype=int32>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.get_iterator_id_fn at 0x7fe7f79771a0>: DoNotConvert rule for tensorflow
+Converted call: <function _from_generator.<locals>.generator_next_fn at 0x7fe69c104e00>
+    args: (<tf.Tensor 'args_0:0' shape=<unknown> dtype=int64>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.generator_next_fn at 0x7fe69c104e00>: DoNotConvert rule for tensorflow
+Converted call: <function _from_generator.<locals>.finalize_fn at 0x7fe69c105080>
+    args: (<tf.Tensor 'args_0:0' shape=<unknown> dtype=int64>,)
+    kwargs: {}
+
+Allowlisted: <function _from_generator.<locals>.finalize_fn at 0x7fe69c105080>: DoNotConvert rule for tensorflow
+AutoGraph could not transform <function pad_batch at 0x7fc3b1021800> and will run it as-is.
+Please report this to the TensorFlow team. When filing the bug, set the verbosity to 10 (on Linux, `export AUTOGRAPH_VERBOSITY=10`) and attach the full output.
+Cause: expected exactly one node, got [<gast.gast.Expr object at 0x7fc26edb8c50>, <gast.gast.Import object at 0x7fc26de286d0>, <gast.gast.ImportFrom object at 0x7fc26ef07510>, <gast.gast.Import object at 0x7fc26f22c110>, <gast.gast.ImportFrom object at 0x7fc26de29d10>, <gast.gast.ImportFrom object at 0x7fc26de29c10>, <gast.gast.FunctionDef object at 0x7fc26dfa53d0>]
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7fc26ee37ce0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7fc26ee37ce0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7fc26ee37ce0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7fc26ee37ce0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7fc26ee37ce0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7fc26ee37ce0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7fc26ee923e0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7fc26ee923e0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7fc26ee923e0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7fc26ee923e0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7fc26ee923e0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7fc26ee923e0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch at 0x7f03d570d120> and will run it as-is.
+Please report this to the TensorFlow team. When filing the bug, set the verbosity to 10 (on Linux, `export AUTOGRAPH_VERBOSITY=10`) and attach the full output.
+Cause: expected exactly one node, got [<gast.gast.Expr object at 0x7f03d562fad0>, <gast.gast.Import object at 0x7f03d4eb0250>, <gast.gast.ImportFrom object at 0x7f03d557b190>, <gast.gast.Import object at 0x7f03bffc2390>, <gast.gast.ImportFrom object at 0x7f03bffc2410>, <gast.gast.ImportFrom object at 0x7f03bffc1cd0>, <gast.gast.FunctionDef object at 0x7f03bfcbe3d0>]
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d5798040> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d5798040>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d5798040> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d5798040>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d5798040> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d5798040>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57d9800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57a6160> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57a6160>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d5791620> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d5791620>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d5791620> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d5791620>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d5791620> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d5791620>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57d8ea0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57d8ea0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57d8ea0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57d8ea0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d57d8ea0> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d57d8ea0>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03d5791620> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03d5791620>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+AutoGraph could not transform <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800> and will run it as-is.
+Cause: could not parse the source code of <function pad_batch.<locals>.<lambda> at 0x7f03bcd11800>: no matching AST found among candidates:
+
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert

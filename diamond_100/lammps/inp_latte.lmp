@@ -1,0 +1,70 @@
+##########################################################
+# MD with latte on diamond
+##########################################################
+dimension       3
+boundary        p p p   # periodic boundary conditions 
+atom_style      atomic
+atom_modify     map array
+
+units           metal
+
+# read starting configuration
+read_data       POSCAR.lmp
+replicate       2 2 2 #supercella 6x6x12 della configurazione in start.data
+
+# latte potential
+pair_style     latte
+pair_coeff * * ../model_C
+
+# relaxation
+#min_style sd
+#minimize 1.0e-4 1.0e-6 100 1000
+fix 1 all box/relax tri 0.0 vmax 0.01
+min_style cg
+minimize 0.0 1e-06 100 1000
+unfix 1
+
+# options
+velocity all create 300.0 4928459
+timestep	0.001
+thermo          100
+thermo_style custom step temp pe ke etotal press vol cella cellb cellc
+
+# ---- MD ---- 
+# NVT equilibration
+fix nvt_eq all nvt temp 300. 300. 0.01 
+run 1000
+unfix nvt_eq
+
+# NPT 
+fix npt_eq all npt temp 300. 300. 0.01 tri 0.0 0.0 1
+run 100000
+#unfix npt_eq
+
+
+# NVE production
+#fix nve_prod all nve
+## dump
+#dump            velocities all custom 1 vel.lmpstrj id vx vy vz
+#dump_modify     velocities sort id header no
+##dump aa all custom 1 pos.dat xsu ysu zsu
+##dump_modify aa sort id header no
+#restart 100000 restarts/tmp.restart
+#run 1
+
+
+# --- end MD ---
+
+
+
+
+
+
+
+#lattice         diamond $a
+#region          box prism 0 1.0 0 1.0 0 1.0 0.0 0.0 0.0
+#create_box      1 box
+#create_atoms    1 box
+
+#mass 1 12.0107
+

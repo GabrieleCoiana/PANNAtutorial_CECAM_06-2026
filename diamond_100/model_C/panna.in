@@ -1,0 +1,11 @@
+species=1,C
+model=MLP
+architecture=4,150,64,32,1
+activation=0
+model_file=model.bin
+cont_sp=0
+descriptor=LATTE
+cutoff=5.5
+descriptor_shape=3:50,0,1:50,1,2[1(0,),1(0,),]:50,2,3[1(0,),2(0,1,),1(1,),]
+sigma=1.0
+format=0

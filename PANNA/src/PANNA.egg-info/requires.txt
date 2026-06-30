@@ -1,0 +1,8 @@
+numpy
+mendeleev
+scipy
+tensorflow>=2
+jax[cuda12]==0.4.25
+dm-haiku
+optax
+ase
